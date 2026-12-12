@@ -226,6 +226,13 @@
   .bild.b-stats img{max-height:calc(100dvh - 500px);min-height:180px}
   .bild.b-logos img{max-height:calc(100dvh - 230px);border:1px solid var(--hwz-blue-pale)}
   .bild figcaption{font-size:13px;color:var(--hwz-muted);margin-top:6px}
+  /* full-bleed sections: image runs edge to edge across the whole viewport width */
+  html{overflow-x:clip}
+  .abschnitt.vollbild{width:100vw;margin-left:calc(50% - 50vw);padding-left:0;padding-right:0}
+  .vollbild .kicker,.vollbild h2,.vollbild .facts,.vollbild .kennzahlen,.vollbild .hinweis,.vollbild .small{padding-left:24px;padding-right:24px;box-sizing:border-box}
+  .vollbild .bild,.vollbild .bild .zoom{width:100%;max-width:none}
+  .vollbild .bild img,.vollbild .foto,.portrait.vollbild .foto{width:100%;max-width:none;max-height:none;height:auto;border:0;border-radius:0;margin:8px 0 18px}
+  .vollbild .bild.b-stats img,.vollbild .bild.b-logos img{max-height:none;min-height:0;border:0}
   .kennzahlen{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));width:100%;max-width:1000px;margin:20px 0 0;padding:0}
   .kennzahlen div{padding:10px 12px;border-radius:var(--r-chip);background:var(--hwz-blue-pale);text-align:left}
   .kennzahlen dt{font-size:13px;color:var(--hwz-muted)}
