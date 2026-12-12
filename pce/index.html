@@ -207,6 +207,8 @@
   .tabs button:focus-visible{outline:2px solid var(--hwz-blue);outline-offset:2px}
   [role=tabpanel][hidden]{display:none}
   .about p{max-width:70ch}
+  .about-kopf{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+  .about-kopf .foto{width:180px;height:225px;object-fit:cover;border-radius:var(--r-chip);flex:0 0 auto}
   .about .facts{display:flex;gap:20px;flex-wrap:wrap;margin:6px 0 18px}
   .logobild{margin:0}
   .logobild img{display:block;width:100%;height:auto;border:1px solid var(--hwz-blue-pale);border-radius:var(--r-chip)}
@@ -268,8 +270,10 @@
   <p>Fragen vor, während und nach dem Kurs: <a href="mailto:ralph.hutter@fh-hwz.ch">ralph.hutter@fh-hwz.ch</a></p>
 </section></div><div role="tabpanel" id="p-about" aria-labelledby="t-about" hidden><section class="about" aria-labelledby="h-about">
   <p class="kicker">About</p>
+  <div class="about-kopf"><img class="foto" src="ralph-hutter.jpg" alt="Porträt Ralph Hutter"><div>
   <h2 id="h-about">Ralph Hutter</h2>
   <div class="facts"><span>Studiengangsleiter</span><a href="mailto:ralph.hutter@fh-hwz.ch">ralph.hutter@fh-hwz.ch</a><a href="https://ch.linkedin.com/pub/ralph-hutter/26/764/a40" target="_blank" rel="noopener">LinkedIn-Profil</a></div>
+  </div></div>
   <p>Der diplomierte Informatiker mit MBA-Abschluss hat über 20 Jahre Berufserfahrung in Digitalisierungsprojekten und Digital Product Management bei Schweizer Banken und führenden Software-Herstellern. Hauptberuflich arbeitet er als Head Ecosystems &amp; Partnerships bei Finnova.</p><p>Ralph ist Gründer des Product Design Toolkits, einem AI-basierten Toolkit für die Produktentwicklung, von der ersten Idee bis zur Markteinführung.</p><p>Seit 2009 doziert er an der HWZ in verschiedenen CAS, MAS und EMBA Studiengängen. Als Studiengangsleiter führt er die CAS Digital Business Models &amp; Strategy with AI HWZ und den CAS Digital Product Management with AI HWZ sowie die Vertiefungsrichtung Major in Digital Value Creation im MAS Digital Business.</p><p>Seine Themenschwerpunkte sind Digitale Geschäftsmodelle und Digital Product Management mit besonderem Fokus auf Einsatz von AI in der Produkt-, Service- und Strategieentwicklung.</p><p>Seine Freizeit verbringt er vorzugsweise mit Geocaching, in digitalen Kunstausstellungen und auf dem Fahrrad. Er bäckt leidenschaftlich gerne Brot und lässt seine AI Agents die Rezepte verwalten.</p>
   <h3>Verantwortlich für</h3><ul class="links"><li><a href="https://fh-hwz.ch/de/weiterbildung/cas/cas-digital-business-models-and-strategy-with-ai-hwz" target="_blank" rel="noopener"><b>CAS Digital Business Models &amp; Strategy with AI HWZ</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/cas/cas-digital-product-management-with-ai-hwz" target="_blank" rel="noopener"><b>CAS Digital Product Management with AI HWZ</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/mas/mas-digital-business-hwz-major-in-digital-value-creation" target="_blank" rel="noopener"><b>MAS Digital Business HWZ, Major in Digital Value Creation</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/seminar/seminar-claude-ai-und-prompt-engineering-fur-einsteiger-hwz" target="_blank" rel="noopener"><b>Seminar Claude.AI und Prompt Engineering für Einsteiger HWZ</b></a></li></ul>
 </section><section aria-labelledby="h-logos">
@@ -284,6 +288,6 @@ z.onclick=o;l.onclick=c;document.addEventListener("keydown",function(ev){if(ev.k
 </section></div><script>(function(){var t={kurs:"p-kurs",about:"p-about"};function show(n){if(!t[n])n="kurs";for(var k in t){document.getElementById(t[k]).hidden=k!==n;document.getElementById("t-"+k).setAttribute("aria-selected",k===n);}try{history.replaceState(null,"",n==="kurs"?location.pathname+location.search:"#"+n)}catch(e){}}document.getElementById("t-kurs").onclick=function(){show("kurs")};document.getElementById("t-about").onclick=function(){show("about")};show(location.hash.slice(1));})();</script>
 <footer>
   <div class="mark" role="img" aria-label="HWZ"></div>
-  <span>PCE-2026-1-HWZ · Version 0.3.3 · Stand 12.12.2026</span>
+  <span>PCE-2026-1-HWZ · Version 0.3.4 · Stand 12.12.2026</span>
 </footer>
 </main>
