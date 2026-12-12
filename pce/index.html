@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ein persönlicher Agent in acht Stufen · Kursmaterial</title>
+<title>From Prompt to Context Engineering · Kursmaterial</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -206,6 +206,7 @@
   .tabs button[aria-selected=true]{color:var(--hwz-blue);border-bottom-color:var(--hwz-blue)}
   .tabs button:focus-visible{outline:2px solid var(--hwz-blue);outline-offset:2px}
   [role=tabpanel][hidden]{display:none}
+  .untertitel{font-size:clamp(18px,2.4vw,24px);font-weight:500;margin:-4px 0 12px;opacity:.92}
   .about p{max-width:70ch}
   .about-kopf{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
   .about-kopf .foto{width:180px;height:225px;object-fit:cover;border-radius:var(--r-chip);flex:0 0 auto}
@@ -230,7 +231,8 @@
 <header class="masthead">
   <div class="masthead-inner">
     <div class="logo" role="img" aria-label="HWZ Hochschule für Wirtschaft Zürich"></div>
-    <h1>Ein persönlicher Agent in acht Stufen</h1>
+    <h1>From Prompt to Context Engineering</h1>
+    <p class="untertitel">Ein persönlicher Agent in acht Stufen</p>
     <p class="lede">Alles für den Halbtag an einem Ort. Voraussetzungen, Daten und Links, auch nach dem Kurs zum Nachschlagen.</p>
     <div class="meta"><span>Samstag, 12. Dezember 2026</span><span>HWZ Hochschule für Wirtschaft Zürich, Sihlhof FH 402</span><span>Kursleitung Ralph Hutter</span></div>
   </div>
@@ -288,6 +290,6 @@ z.onclick=o;l.onclick=c;document.addEventListener("keydown",function(ev){if(ev.k
 </section></div><script>(function(){var t={kurs:"p-kurs",about:"p-about"};function show(n){if(!t[n])n="kurs";for(var k in t){document.getElementById(t[k]).hidden=k!==n;document.getElementById("t-"+k).setAttribute("aria-selected",k===n);}try{history.replaceState(null,"",n==="kurs"?location.pathname+location.search:"#"+n)}catch(e){}}document.getElementById("t-kurs").onclick=function(){show("kurs")};document.getElementById("t-about").onclick=function(){show("about")};show(location.hash.slice(1));})();</script>
 <footer>
   <div class="mark" role="img" aria-label="HWZ"></div>
-  <span>PCE-2026-1-HWZ · Version 0.3.4 · Stand 12.12.2026</span>
+  <span>PCE-2026-1-HWZ · Version 0.3.5 · Stand 12.12.2026</span>
 </footer>
 </main>
