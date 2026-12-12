@@ -210,6 +210,13 @@
   .about .facts{display:flex;gap:20px;flex-wrap:wrap;margin:6px 0 18px}
   .logobild{margin:0}
   .logobild img{display:block;width:100%;height:auto;border:1px solid var(--hwz-blue-pale);border-radius:var(--r-chip)}
+  .logobild .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+  .logobild .zoom:focus-visible{outline:2px solid var(--hwz-blue);outline-offset:3px}
+  .logobild figcaption{font-size:13px;color:var(--hwz-muted);margin-top:6px}
+  .lightbox{position:fixed;inset:0;z-index:50;background:#fff;display:flex;align-items:center;justify-content:center;cursor:zoom-out}
+  .lightbox[hidden]{display:none}
+  .lightbox img{max-width:100vw;max-height:100dvh;object-fit:contain}
+  .lightbox button{position:absolute;top:12px;right:16px;font-size:34px;line-height:1;border:0;background:none;color:var(--hwz-dark);cursor:pointer}
   .logos{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
   .logos li{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:92px;padding:14px 16px;border:1px solid var(--hwz-blue-pale);border-radius:var(--r-chip)}
   .logos img{max-width:100%;max-height:56px;object-fit:contain;align-self:flex-start}
@@ -267,11 +274,16 @@
   <h3>Verantwortlich für</h3><ul class="links"><li><a href="https://fh-hwz.ch/de/weiterbildung/cas/cas-digital-business-models-and-strategy-with-ai-hwz" target="_blank" rel="noopener"><b>CAS Digital Business Models &amp; Strategy with AI HWZ</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/cas/cas-digital-product-management-with-ai-hwz" target="_blank" rel="noopener"><b>CAS Digital Product Management with AI HWZ</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/mas/mas-digital-business-hwz-major-in-digital-value-creation" target="_blank" rel="noopener"><b>MAS Digital Business HWZ, Major in Digital Value Creation</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/seminar/seminar-claude-ai-und-prompt-engineering-fur-einsteiger-hwz" target="_blank" rel="noopener"><b>Seminar Claude.AI und Prompt Engineering für Einsteiger HWZ</b></a></li></ul>
 </section><section aria-labelledby="h-logos">
   <p class="kicker">Referenzen</p>
-  <h2 id="h-logos">Zusammenarbeit und Engagements</h2>
-  <figure class="logobild"><img src="logos.png" alt="Logos von Raiffeisen, Viviance, Graubündner Kantonalbank, Digital Namics, HWZ, Finnova, Product Design Toolkit, GoBugFree, Open Banking Project.ch, BEI Business Engineering Institute St. Gallen und Hochschule Luzern IFZ"></figure>
+  <h2 id="h-logos">Werdegang</h2>
+  <figure class="logobild"><button type="button" class="zoom" aria-label="Bild im Vollbild anzeigen"><img src="logos.png" alt="Logos von Raiffeisen, Viviance, Graubündner Kantonalbank, Digital Namics, HWZ, Finnova, Product Design Toolkit, GoBugFree, Open Banking Project.ch, BEI Business Engineering Institute St. Gallen und Hochschule Luzern IFZ"></button><figcaption>Zum Vergrössern anklicken</figcaption></figure>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Vollbild"><img src="logos.png" alt=""><button type="button" aria-label="Schliessen">&times;</button></div>
+<script>(function(){var l=document.getElementById("lightbox"),z=document.querySelector(".zoom");if(!l||!z)return;
+function o(){l.hidden=false;document.body.style.overflow="hidden";l.querySelector("button").focus()}
+function c(){l.hidden=true;document.body.style.overflow="";z.focus()}
+z.onclick=o;l.onclick=c;document.addEventListener("keydown",function(ev){if(ev.key==="Escape"&&!l.hidden)c()})})();</script>
 </section></div><script>(function(){var t={kurs:"p-kurs",about:"p-about"};function show(n){if(!t[n])n="kurs";for(var k in t){document.getElementById(t[k]).hidden=k!==n;document.getElementById("t-"+k).setAttribute("aria-selected",k===n);}try{history.replaceState(null,"",n==="kurs"?location.pathname+location.search:"#"+n)}catch(e){}}document.getElementById("t-kurs").onclick=function(){show("kurs")};document.getElementById("t-about").onclick=function(){show("about")};show(location.hash.slice(1));})();</script>
 <footer>
   <div class="mark" role="img" aria-label="HWZ"></div>
-  <span>PCE-2026-1-HWZ · Version 0.3.1 · Stand 12.12.2026</span>
+  <span>PCE-2026-1-HWZ · Version 0.3.2 · Stand 12.12.2026</span>
 </footer>
 </main>
