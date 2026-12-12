@@ -186,7 +186,7 @@
   /* Fortschritt, Marke, Zaehler */
   .bar{position:fixed;left:0;top:0;height:3px;background:var(--hwz-blue);width:0;
        transition:width .18s ease;z-index:5}
-  .mark{position:fixed;left:36px;bottom:26px;width:56px;height:31px;
+  .mark{display:block;cursor:pointer;position:fixed;left:36px;bottom:26px;width:56px;height:31px;
         background-image:var(--logo-blue);background-size:contain;background-repeat:no-repeat;
         background-position:left bottom;z-index:5}
   .foot{position:fixed;left:106px;bottom:30px;font-size:12px;color:var(--hwz-muted);z-index:5}
@@ -220,7 +220,7 @@
 <h1>From Prompt to Context Engineering</h1>
 <h2>Ein persönlicher Agent in acht Stufen</h2>
 <hr class="rule">
-<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.6.2</span></div>
+<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.6.3</span></div>
 </section>
 <section class="slide">
 <p class="kicker">Vorstellung</p>
@@ -448,8 +448,8 @@
 
 </div>
 
-<div class="mark" role="img" aria-label="HWZ"></div>
-<div class="foot">From Prompt to Context Engineering · MCA-AIF26-1 · v0.6.2</div>
+<a class="mark" href="#1" role="link" aria-label="Zur ersten Folie" title="Zur ersten Folie"></a>
+<div class="foot">From Prompt to Context Engineering · MCA-AIF26-1 · v0.6.3</div>
 <div class="hud">
   <button id="prev" aria-label="Vorherige Folie">&#8592;</button>
   <span class="n"><span id="cur">1</span>&thinsp;/&thinsp;<span id="tot">1</span></span>
@@ -473,6 +473,7 @@
     var n=parseInt((location.hash||'').replace('#',''),10);
     show(isNaN(n)?0:n-1,false);
   }
+  [].forEach.call(document.querySelectorAll('.mark,.slide.end .logo'),function(l){l.style.cursor='pointer';l.title='Zur ersten Folie';l.onclick=function(e){e.preventDefault();show(0);};});
   document.addEventListener('keydown',function(e){
     if(e.metaKey||e.ctrlKey||e.altKey)return;
     if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' '){e.preventDefault();show(i+1);}
