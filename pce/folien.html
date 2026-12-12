@@ -174,6 +174,13 @@
   .dgm .mks{fill:var(--hwz-red)}
   .dgm .divr{stroke:var(--hwz-blue-pale);stroke-width:1;stroke-dasharray:4 5}
 
+  .phone{height:min(62dvh,560px);aspect-ratio:9/18.5;border-radius:38px;background:#1b1b1b;padding:9px;box-shadow:0 2px 18px rgba(0,20,71,.25);margin:0 auto}
+  .phone .scr{height:100%;border-radius:30px;background:#F5F4EE;display:flex;flex-direction:column;overflow:hidden;font-family:Inter,sans-serif;color:#1f1e1d}
+  .phone .pbar{padding:34px 18px 10px;font-size:13px;font-weight:600;text-align:center;border-bottom:1px solid #e4e2d8}
+  .phone .msgs{flex:1;padding:16px 14px;display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:1.45}
+  .phone .me{align-self:flex-end;background:#E9E6DC;padding:9px 13px;border-radius:16px;max-width:80%}
+  .phone .ai{align-self:flex-start;max-width:90%}
+  .phone .in{margin:10px 12px 16px;border:1px solid #d9d6ca;border-radius:22px;background:#fff;padding:12px 16px;font-size:13px;color:#8a877c}
   /* Diagrammfolie: kompakter Kopf, Hoehenbremse gegen Ueberlauf */
   .slide.fig{gap:14px;padding-top:44px;padding-bottom:74px}
   .slide.fig h2{font-size:clamp(22px,2.6vw,30px)}
@@ -220,13 +227,18 @@
 <h1>From Prompt to Context Engineering</h1>
 <h2>Ein persönlicher Agent in acht Stufen</h2>
 <hr class="rule">
-<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.6.4</span></div>
+<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.7.0</span></div>
 </section>
 <section class="slide">
 <p class="kicker">Vorstellung</p>
 <h2>Ralph Hutter</h2>
 <p class="lede">Informatiker und MBA, über 20 Jahre in Digitalisierungsprojekten und Digital Product Management.</p>
 <div class="grid g2"><div class="card head"><h3>Lehre</h3><div class="body"><p>Dozent an der HWZ seit 2009 in CAS, MAS und EMBA, Studiengangsleiter mit Fokus auf AI.</p></div></div><div class="card head"><h3>Gründer</h3><div class="body"><p>Product Design Toolkit und Tokenburners, eine AI Innovator Community.</p></div></div></div>
+</section>
+<section class="slide fig">
+<p class="kicker">Hello Claude...</p>
+<h2>Der erste Kontakt: Claude Mobile App</h2>
+<div class="phone" role="img" aria-label="Claude Mobile App: Nachricht Hello Claude mit Antwort"><div class="scr"><div class="pbar">Claude</div><div class="msgs"><div class="me">Hello Claude</div><div class="ai">Hallo! Schön, dich zu sehen. Woran arbeitest du heute?</div></div><div class="in">Antworte Claude...</div></div></div>
 </section>
 <section class="slide">
 <p class="kicker">Ausgangspunkt</p>
@@ -447,7 +459,7 @@
 </div>
 
 <a class="mark" href="#1" role="link" aria-label="Zur ersten Folie" title="Zur ersten Folie"></a>
-<div class="foot">From Prompt to Context Engineering · MCA-AIF26-1 · v0.6.4</div>
+<div class="foot">From Prompt to Context Engineering · MCA-AIF26-1 · v0.7.0</div>
 <div class="hud">
   <button id="prev" aria-label="Vorherige Folie">&#8592;</button>
   <span class="n"><span id="cur">1</span>&thinsp;/&thinsp;<span id="tot">1</span></span>
