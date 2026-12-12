@@ -243,10 +243,10 @@
 <main class="wrap"><a class="back" href="index.html">&larr; Zurück zum Kursmaterial</a><article class="page"><h1>Voraussetzungen und Installation</h1>
 <h2>Vorbereitungsauftrag</h2>
 <p>Bitte installiere alle Tools <strong>vor dem Kurs</strong>. Die Vorbereitung dauert ca. 30 Minuten.</p>
-<p>Die Reihenfolge ist zwingend: <strong>zuerst das Abo, danach Claude Code und Claude Desktop installieren.</strong> Die Anmeldung in Claude Code funktioniert nur mit einem bezahlten Konto. Installiert werden zwei Zugänge: die Claude Desktop App und Claude Code im Terminal.</p>
+<p>Die Reihenfolge ist zwingend: <strong>zuerst das Abo, danach Claude Desktop installieren.</strong> Die Anmeldung in Claude Code funktioniert nur mit einem bezahlten Konto. Optional kommt Claude Code im Terminal dazu.</p>
 <h3>Welches Gerät mitnehmen?</h3>
 <p>Mitbringen: der <strong>private Laptop</strong> mit macOS 13 oder neuer oder Windows 10 (Version 1809) oder neuer. Firmenrechner haben oft keine Administrationsrechte, sodass keine Software installiert werden kann und Internetressourcen möglicherweise gesperrt sind. Tablets wie iPads und Chromebooks funktionieren nicht.</p>
-<p>Wichtig: Der Kurs arbeitet von Beginn an mit Claude Code. Wer nicht vorbereitet ist, verliert in den ersten Minuten den Anschluss.</p>
+<p>Wichtig: Der Kurs arbeitet von Beginn an mit Claude Code in der Desktop App. Wer nicht vorbereitet ist, verliert in den ersten Minuten den Anschluss.</p>
 <hr />
 <h2>Was du installierst</h2>
 <table>
@@ -264,13 +264,25 @@
 <td>USD 20/Mt.</td>
 </tr>
 <tr>
-<td>Claude Code (Terminal)</td>
-<td>https://code.claude.com/docs/en/quickstart</td>
-<td>inkl. in Pro</td>
-</tr>
-<tr>
 <td>Claude Desktop (App)</td>
 <td>https://claude.ai/download</td>
+<td>inkl. in Pro</td>
+</tr>
+</tbody>
+</table>
+<h3>Claude Code (Terminal), optional</h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Link</th>
+<th>Kosten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude Code (Terminal)</td>
+<td>https://code.claude.com/docs/en/quickstart</td>
 <td>inkl. in Pro</td>
 </tr>
 </tbody>
@@ -288,7 +300,22 @@
 <p>Wenn du bereits Claude Pro, Max oder ein Team-Konto nutzt: du bist bereit, kein weiterer Schritt nötig.</p>
 </blockquote>
 <hr />
-<h2>Schritt 2: Claude Code im Terminal installieren</h2>
+<h2>Schritt 2: Claude Desktop installieren</h2>
+<p>Der Kurs arbeitet in der <strong>Claude Desktop App</strong> (Registerkarte <strong>Code</strong>). Die App enthält Claude Code bereits, Node.js ist dafür nicht nötig.</p>
+<ol>
+<li>Gehe auf <a href="https://claude.ai/download">claude.ai/download</a> und lade die App für das eigene Betriebssystem herunter:
+   - <a href="https://claude.ai/api/desktop/darwin/universal/dmg/latest/redirect">macOS</a> (Intel und Apple Silicon)
+   - <a href="https://claude.ai/api/desktop/win32/x64/setup/latest/redirect">Windows x64</a> (die meisten Windows-Laptops)
+   - <a href="https://claude.ai/api/desktop/win32/arm64/setup/latest/redirect">Windows ARM64</a> (nur Geräte mit ARM-Prozessor, z.B. Surface mit Snapdragon)</li>
+<li>Mac: die heruntergeladene Datei öffnen und <strong>Claude</strong> in den Ordner <strong>Programme</strong> ziehen. Windows: den Installer ausführen.</li>
+<li>Claude starten (Mac: Programme, Windows: Startmenü) und mit dem Konto aus Schritt 1 anmelden.</li>
+<li>In der linken Seitenleiste die Registerkarte <strong>Code</strong> öffnen. Wenn nur Symbole sichtbar sind, zeigt das Daraufzeigen den Namen. Erscheint die Aufforderung, ein Abo abzuschliessen, hat das Konto kein Pro-Abo. Erscheint die Aufforderung, sich online anzumelden: Anmeldung im Browser abschliessen und die App neu starten.</li>
+<li>Die App schliessen. Mehr ist vorab nicht nötig, die erste Session folgt im Kurs.</li>
+</ol>
+<p>Mindestversionen: macOS 13, Windows 10. Die App aktualisiert sich selbst.</p>
+<hr />
+<h2>Claude Code (Terminal), optional</h2>
+<p>Die Installation im Terminal ist für den Kurs nicht nötig. Sie ist eine Ergänzung für alle, die Claude Code auch ausserhalb der Desktop App nutzen wollen.</p>
 <p>Claude Code läuft im <strong>Terminal</strong>, einem Fenster, in das Befehle als Text eingegeben werden. Die Installation besteht aus einem einzigen Befehl. Administratorrechte sind dafür nicht nötig, und Node.js muss nicht installiert werden.</p>
 <h3>Mac</h3>
 <ol>
@@ -334,26 +361,11 @@
 <li><strong>Anmeldung schlägt fehl oder Claude Code verlangt ein Abo:</strong> Das Konto hat kein Pro-Abo. Auf claude.ai unter Einstellungen den Plan prüfen.</li>
 </ul>
 <hr />
-<h2>Schritt 3: Claude Desktop installieren</h2>
-<p>Im Kurs kommen zwei Zugänge zu Claude Code zum Einsatz: die <strong>Claude Desktop App</strong> (Registerkarte <strong>Code</strong>) und das <strong>Terminal</strong>. Beide werden vorab installiert. Die Desktop App enthält Claude Code bereits, Node.js ist dafür nicht nötig. Die Installation im Terminal (Schritt 2) bleibt trotzdem nötig, weil der Kurs auch dort arbeitet.</p>
-<ol>
-<li>Gehe auf <a href="https://claude.ai/download">claude.ai/download</a> und lade die App für das eigene Betriebssystem herunter:
-   - <a href="https://claude.ai/api/desktop/darwin/universal/dmg/latest/redirect">macOS</a> (Intel und Apple Silicon)
-   - <a href="https://claude.ai/api/desktop/win32/x64/setup/latest/redirect">Windows x64</a> (die meisten Windows-Laptops)
-   - <a href="https://claude.ai/api/desktop/win32/arm64/setup/latest/redirect">Windows ARM64</a> (nur Geräte mit ARM-Prozessor, z.B. Surface mit Snapdragon)</li>
-<li>Mac: die heruntergeladene Datei öffnen und <strong>Claude</strong> in den Ordner <strong>Programme</strong> ziehen. Windows: den Installer ausführen.</li>
-<li>Claude starten (Mac: Programme, Windows: Startmenü) und mit dem Konto aus Schritt 1 anmelden.</li>
-<li>In der linken Seitenleiste die Registerkarte <strong>Code</strong> öffnen. Wenn nur Symbole sichtbar sind, zeigt das Daraufzeigen den Namen. Erscheint die Aufforderung, ein Abo abzuschliessen, hat das Konto kein Pro-Abo. Erscheint die Aufforderung, sich online anzumelden: Anmeldung im Browser abschliessen und die App neu starten.</li>
-<li>Die App schliessen. Mehr ist vorab nicht nötig, die erste Session folgt im Kurs.</li>
-</ol>
-<p>Mindestversionen: macOS 13, Windows 10. Die App aktualisiert sich selbst.</p>
-<hr />
 <h2>Alles geprüft? Kurztest</h2>
 <ul>
-<li>&#9744; <code>claude --version</code> zeigt eine Versionsnummer.</li>
-<li>&#9744; <code>claude</code> startet ohne neue Anmeldung und antwortet auf eine Frage.</li>
 <li>&#9744; Claude Desktop startet, die Anmeldung steht, die Registerkarte <strong>Code</strong> ist sichtbar.</li>
 <li>&#9744; Die Zugangsdaten zu Claude sind bekannt.</li>
+<li>&#9744; Optional, nur mit Terminal-Installation: <code>claude --version</code> zeigt eine Versionsnummer, und <code>claude</code> startet ohne neue Anmeldung.</li>
 </ul>
 <p>Wenn alles abgehakt ist: du bist bereit. Fertig.</p>
 <hr /></article></main>
