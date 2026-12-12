@@ -201,6 +201,18 @@
   .qr{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
   .qr svg{width:180px;height:180px;flex:0 0 auto}
   .qr code{word-break:break-all}
+  .tabs{display:flex;gap:4px;margin:0 0 8px;border-bottom:1px solid var(--hwz-blue-pale)}
+  .tabs button{font:inherit;font-weight:600;font-size:16px;padding:12px 20px;background:none;border:0;border-bottom:3px solid transparent;color:var(--hwz-muted);cursor:pointer}
+  .tabs button[aria-selected=true]{color:var(--hwz-blue);border-bottom-color:var(--hwz-blue)}
+  .tabs button:focus-visible{outline:2px solid var(--hwz-blue);outline-offset:2px}
+  [role=tabpanel][hidden]{display:none}
+  .about p{max-width:70ch}
+  .about .facts{display:flex;gap:20px;flex-wrap:wrap;margin:6px 0 18px}
+  .logos{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+  .logos li{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:92px;padding:14px 16px;border:1px solid var(--hwz-blue-pale);border-radius:var(--r-chip)}
+  .logos img{max-width:100%;max-height:56px;object-fit:contain;align-self:flex-start}
+  .logos b{font-size:17px;line-height:1.25}
+  .logos span{font-size:13px;color:var(--hwz-muted)}
   @media (max-width:700px){.tile{min-height:0}.links a{flex-direction:column;gap:2px}}
   @media print{.tile{break-inside:avoid}a.tile:hover{background:var(--hwz-blue-pale)}}
 </style>
@@ -213,7 +225,7 @@
   </div>
 </header>
 <main class="wrap">
-<section aria-labelledby="h-material">
+<nav class="tabs" role="tablist" aria-label="Bereiche"><button role="tab" id="t-kurs" aria-controls="p-kurs" aria-selected="true">Kurs</button><button role="tab" id="t-about" aria-controls="p-about" aria-selected="false">About</button></nav><div role="tabpanel" id="p-kurs" aria-labelledby="t-kurs"><section aria-labelledby="h-material">
   <p class="kicker">Kursmaterial</p>
   <h2 id="h-material">Hier geht es los</h2>
   <div class="tiles">
@@ -245,9 +257,19 @@
   <div class="qr"><svg role="img" aria-label="QR-Code zu dieser Seite" viewBox="0 0 296 296" xmlns="http://www.w3.org/2000/svg"   class="segno"><g transform="scale(8)"><path fill="#fff" d="M0 0h37v37h-37z"/><path class="qrline" stroke="#002fa8" d="M2 2.5h7m1 0h5m2 0h4m3 0h1m3 0h7m-33 1h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m8 0h1m3 0h4m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h6m1 0h3m1 0h2m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m1 0h1m4 0h4m2 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m3 0h6m2 0h1m1 0h1m5 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-24 1h2m4 0h2m2 0h1m-19 1h1m4 0h3m1 0h1m2 0h5m4 0h1m1 0h2m5 0h2m-33 1h1m2 0h1m1 0h1m1 0h5m1 0h1m2 0h2m1 0h1m3 0h1m4 0h3m-31 1h5m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m6 0h1m3 0h1m1 0h2m-29 1h1m1 0h1m2 0h2m2 0h1m3 0h1m2 0h2m1 0h1m1 0h8m-31 1h1m2 0h1m1 0h2m3 0h1m2 0h2m1 0h2m1 0h1m2 0h2m1 0h2m4 0h1m-33 1h1m1 0h2m1 0h1m1 0h3m3 0h1m1 0h2m1 0h3m2 0h1m2 0h2m2 0h3m-33 1h2m1 0h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h2m3 0h2m1 0h3m1 0h1m2 0h1m-31 1h1m1 0h3m3 0h4m1 0h1m3 0h1m1 0h1m4 0h1m1 0h1m2 0h1m1 0h1m-32 1h1m3 0h6m3 0h2m1 0h2m3 0h1m2 0h1m1 0h2m3 0h1m-32 1h1m2 0h2m1 0h2m1 0h4m2 0h4m1 0h3m1 0h2m2 0h4m-32 1h1m1 0h2m1 0h7m1 0h1m2 0h4m2 0h2m2 0h1m1 0h2m1 0h1m-31 1h4m1 0h3m2 0h4m1 0h1m1 0h1m2 0h1m5 0h3m-31 1h1m1 0h1m2 0h3m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h4m1 0h3m2 0h1m-33 1h1m1 0h1m1 0h2m1 0h1m2 0h1m3 0h1m3 0h2m2 0h2m4 0h2m-30 1h1m1 0h1m2 0h2m1 0h1m7 0h1m3 0h3m5 0h1m2 0h1m-32 1h1m2 0h3m1 0h1m1 0h1m1 0h2m3 0h1m2 0h2m5 0h5m1 0h1m-33 1h3m1 0h3m2 0h1m3 0h1m2 0h1m1 0h1m4 0h7m-22 1h1m1 0h3m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-33 1h7m1 0h3m1 0h4m1 0h1m2 0h5m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m2 0h1m3 0h1m2 0h1m1 0h1m3 0h3m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m2 0h1m1 0h1m1 0h3m3 0h1m1 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m3 0h1m2 0h2m4 0h1m3 0h3m1 0h2m3 0h1m-33 1h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h2m1 0h3m-33 1h1m5 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h1m2 0h1m3 0h4m-31 1h7m2 0h2m5 0h1m1 0h1m3 0h4m1 0h1m3 0h1"/></g></svg>
 <div><p>Code scannen oder Adresse eingeben:</p><p><code>https://ralphhutter.github.io/claude-code/pce/</code></p></div></div>
   <p>Fragen vor, während und nach dem Kurs: <a href="mailto:ralph.hutter@fh-hwz.ch">ralph.hutter@fh-hwz.ch</a></p>
-</section>
+</section></div><div role="tabpanel" id="p-about" aria-labelledby="t-about" hidden><section class="about" aria-labelledby="h-about">
+  <p class="kicker">About</p>
+  <h2 id="h-about">Ralph Hutter</h2>
+  <div class="facts"><span>Studiengangsleiter</span><a href="mailto:ralph.hutter@fh-hwz.ch">ralph.hutter@fh-hwz.ch</a><a href="https://ch.linkedin.com/pub/ralph-hutter/26/764/a40" target="_blank" rel="noopener">LinkedIn-Profil</a></div>
+  <p>Der diplomierte Informatiker mit MBA-Abschluss hat über 20 Jahre Berufserfahrung in Digitalisierungsprojekten und Digital Product Management bei Schweizer Banken und führenden Software-Herstellern. Hauptberuflich arbeitet er als Head Ecosystems &amp; Partnerships bei Finnova.</p><p>Ralph ist Gründer des Product Design Toolkits, einem AI-basierten Toolkit für die Produktentwicklung, von der ersten Idee bis zur Markteinführung.</p><p>Seit 2009 doziert er an der HWZ in verschiedenen CAS, MAS und EMBA Studiengängen. Als Studiengangsleiter führt er die CAS Digital Business Models &amp; Strategy with AI HWZ und den CAS Digital Product Management with AI HWZ sowie die Vertiefungsrichtung Major in Digital Value Creation im MAS Digital Business.</p><p>Seine Themenschwerpunkte sind Digitale Geschäftsmodelle und Digital Product Management mit besonderem Fokus auf Einsatz von AI in der Produkt-, Service- und Strategieentwicklung.</p><p>Seine Freizeit verbringt er vorzugsweise mit Geocaching, in digitalen Kunstausstellungen und auf dem Fahrrad. Er bäckt leidenschaftlich gerne Brot und lässt seine AI Agents die Rezepte verwalten.</p>
+  <h3>Verantwortlich für</h3><ul class="links"><li><a href="https://fh-hwz.ch/de/weiterbildung/cas/cas-digital-business-models-and-strategy-with-ai-hwz" target="_blank" rel="noopener"><b>CAS Digital Business Models &amp; Strategy with AI HWZ</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/cas/cas-digital-product-management-with-ai-hwz" target="_blank" rel="noopener"><b>CAS Digital Product Management with AI HWZ</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/mas/mas-digital-business-hwz-major-in-digital-value-creation" target="_blank" rel="noopener"><b>MAS Digital Business HWZ, Major in Digital Value Creation</b></a></li><li><a href="https://fh-hwz.ch/de/weiterbildung/seminar/seminar-claude-ai-und-prompt-engineering-fur-einsteiger-hwz" target="_blank" rel="noopener"><b>Seminar Claude.AI und Prompt Engineering für Einsteiger HWZ</b></a></li></ul>
+</section><section aria-labelledby="h-logos">
+  <p class="kicker">Referenzen</p>
+  <h2 id="h-logos">Zusammenarbeit und Engagements</h2>
+  <ul class="logos"><li><b>HWZ Hochschule für Wirtschaft Zürich</b><span>Dozent und Studiengangsleiter</span></li><li><b>Finnova</b><span></span></li><li><b>Product Design Toolkit</b><span>Gründer</span></li><li><b>Raiffeisen</b><span></span></li><li><b>Graubündner Kantonalbank</b><span></span></li><li><b>Viviance</b><span>new education</span></li><li><b>Digital Namics</b><span>A Merkle Company</span></li><li><b>GoBugFree</b><span>Freed by the crowd</span></li><li><b>Open Banking Project.ch</b><span></span></li><li><b>BEI Business Engineering Institute St. Gallen</b><span>CC-Ecosystems, Konsortialforschungsprojekt</span></li><li><b>Hochschule Luzern, IFZ Institut für Finanzdienstleistungen Zug</b><span>IFZ Fintech Study und Conference, Advisory Board</span></li></ul>
+</section></div><script>(function(){var t={kurs:"p-kurs",about:"p-about"};function show(n){if(!t[n])n="kurs";for(var k in t){document.getElementById(t[k]).hidden=k!==n;document.getElementById("t-"+k).setAttribute("aria-selected",k===n);}try{history.replaceState(null,"",n==="kurs"?location.pathname+location.search:"#"+n)}catch(e){}}document.getElementById("t-kurs").onclick=function(){show("kurs")};document.getElementById("t-about").onclick=function(){show("about")};show(location.hash.slice(1));})();</script>
 <footer>
   <div class="mark" role="img" aria-label="HWZ"></div>
-  <span>PCE-2026-1-HWZ · Version 0.1.3 · Stand 12.12.2026</span>
+  <span>PCE-2026-1-HWZ · Version 0.2.0 · Stand 12.12.2026</span>
 </footer>
 </main>
