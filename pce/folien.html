@@ -212,13 +212,18 @@
 
 <div class="bar" id="bar"></div>
 <div class="deck" id="deck">
-
 <section class="slide title">
 <div class="logo" role="img" aria-label="HWZ Hochschule für Wirtschaft Zürich"></div>
 <h1>Ein persönlicher Agent in acht Stufen</h1>
 <h2>From Prompt to Context Engineering</h2>
 <hr class="rule">
-<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.3.0</span></div>
+<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.4.0</span></div>
+</section>
+<section class="slide">
+<p class="kicker">Vorstellung</p>
+<h2>Ralph Hutter</h2>
+<p class="lede">Informatiker und MBA, über 20 Jahre in Digitalisierungsprojekten und Digital Product Management.</p>
+<div class="grid g2"><div class="card head"><h3>Lehre</h3><div class="body"><p>Dozent an der HWZ seit 2009 in CAS, MAS und EMBA, Studiengangsleiter mit Fokus auf AI.</p></div></div><div class="card head"><h3>Gründer</h3><div class="body"><p>Product Design Toolkit und Tokenburners, eine AI Innovator Community.</p></div></div></div>
 </section>
 <section class="slide">
 <p class="kicker">Ausgangspunkt</p>
@@ -227,7 +232,7 @@
 <section class="slide fig">
 <p class="kicker">Anatomie</p>
 <h2>Acht Elemente, eines davon ist der Prompt</h2>
-<div class="figbox"><svg class="dgm" viewBox="0 0 960 468" role="img" aria-label="Acht Elemente des Context Window, davon ist nur die aktuelle Nachricht der Prompt"><rect x="8" y="8" width="700" height="49" rx="4" class="bx"/><text x="28" y="39" font-size="20" style="fill:#001447;font-weight:400">System Prompt des Anbieters</text><text x="728" y="39" font-size="17" style="fill:#555555">fest</text><rect x="8" y="65" width="700" height="49" rx="4" class="bx"/><text x="28" y="96" font-size="20" style="fill:#001447;font-weight:400">Instructions for Claude</text><text x="728" y="96" font-size="17" style="fill:#555555">Stufe 1</text><rect x="8" y="122" width="700" height="49" rx="4" class="bx"/><text x="28" y="153" font-size="20" style="fill:#001447;font-weight:400">Projekt: Anweisung und Dateien</text><text x="728" y="153" font-size="17" style="fill:#555555">Stufen 1, 2</text><rect x="8" y="179" width="700" height="49" rx="4" class="bx"/><text x="28" y="210" font-size="20" style="fill:#001447;font-weight:400">Memory</text><text x="728" y="210" font-size="17" style="fill:#555555">Stufe 1</text><rect x="8" y="236" width="700" height="49" rx="4" class="bx"/><text x="28" y="267" font-size="20" style="fill:#001447;font-weight:400">Skills und Konnektoren</text><text x="728" y="267" font-size="17" style="fill:#555555">Stufen 3, 6</text><rect x="8" y="293" width="700" height="49" rx="4" class="bx"/><text x="28" y="324" font-size="20" style="fill:#001447;font-weight:400">Verlauf der Konversation</text><text x="728" y="324" font-size="17" style="fill:#555555">wächst</text><rect x="8" y="350" width="700" height="49" rx="4" class="bx"/><text x="28" y="381" font-size="20" style="fill:#001447;font-weight:400">Gelesene Dateien und Suchergebnisse</text><text x="728" y="381" font-size="17" style="fill:#555555">Stufen 2, 4, 5</text><rect x="8" y="407" width="700" height="49" rx="4" class="bx2"/><text x="28" y="438" font-size="20" style="fill:#FFFFFF;font-weight:600">Aktuelle Nachricht</text><text x="728" y="438" font-size="17" style="fill:#555555">Stufe 0</text></svg></div>
+<div class="figbox"><svg class="dgm" viewBox="0 0 960 468" role="img" aria-label="Acht Elemente des Context Window, davon ist nur die aktuelle Nachricht der Prompt"><rect x="8" y="8" width="700" height="49" rx="4" class="bx"/><text x="28" y="39" font-size="20" style="fill:#001447;font-weight:400">1  System Prompt des Anbieters</text><text x="728" y="39" font-size="17" style="fill:#555555">fest</text><rect x="8" y="65" width="700" height="49" rx="4" class="bx"/><text x="28" y="96" font-size="20" style="fill:#001447;font-weight:400">2  Instructions for Claude</text><text x="728" y="96" font-size="17" style="fill:#555555">dauerhaft, von der Person</text><rect x="8" y="122" width="700" height="49" rx="4" class="bx"/><text x="28" y="153" font-size="20" style="fill:#001447;font-weight:400">3  Projekt: Instructions und Dateien</text><text x="728" y="153" font-size="17" style="fill:#555555">je Vorhaben</text><rect x="8" y="179" width="700" height="49" rx="4" class="bx"/><text x="28" y="210" font-size="20" style="fill:#001447;font-weight:400">4  Memory</text><text x="728" y="210" font-size="17" style="fill:#555555">gewachsen</text><rect x="8" y="236" width="700" height="49" rx="4" class="bx"/><text x="28" y="267" font-size="20" style="fill:#001447;font-weight:400">5  Skills und Konnektoren</text><text x="728" y="267" font-size="17" style="fill:#555555">bei Bedarf geladen</text><rect x="8" y="293" width="700" height="49" rx="4" class="bx"/><text x="28" y="324" font-size="20" style="fill:#001447;font-weight:400">6  Verlauf der Konversation</text><text x="728" y="324" font-size="17" style="fill:#555555">wächst</text><rect x="8" y="350" width="700" height="49" rx="4" class="bx"/><text x="28" y="381" font-size="20" style="fill:#001447;font-weight:400">7  Gelesene Dateien, Suchergebnisse</text><text x="728" y="381" font-size="17" style="fill:#555555">wächst</text><rect x="8" y="407" width="700" height="49" rx="4" class="bx2"/><text x="28" y="438" font-size="20" style="fill:#FFFFFF;font-weight:600">8  Aktuelle Nachricht</text><text x="728" y="438" font-size="17" style="fill:#555555">jetzt</text></svg></div>
 </section>
 <section class="slide">
 <p class="kicker">Kernaussagen</p>
@@ -236,7 +241,7 @@
 <div class="card"><h3>Ganzer Kontext</h3><p>Der Prompt ist nur die Spitze.</p></div>
 <div class="card"><h3>Gestalten statt formulieren</h3><p>Die richtigen Informationen, Werkzeuge und Regeln zur richtigen Zeit.</p></div>
 <div class="card"><h3>Mehr ist nicht besser</h3><p>Relevanz, Struktur und Reihenfolge schlagen Menge.</p></div>
-<div class="card"><h3>Schicht für Schicht</h3><p>Kontext wird bewusst Stufe für Stufe aufgebaut.</p></div>
+<div class="card"><h3>Schicht für Schicht</h3><p>Kontext wird bewusst Element für Element aufgebaut.</p></div>
 </div>
 </section>
 <section class="slide">
@@ -247,7 +252,7 @@
 </section>
 <section class="slide">
 <p class="kicker">Derselbe Auftrag</p>
-<h2>Auf jeder Stufe läuft derselbe Text</h2>
+<h2>Bei jedem Element läuft derselbe Text</h2>
 <pre style="white-space:pre-wrap">Schreibe einen Beitrag von rund 300 Wörtern zur Frage: Wie viel bleibt einem Haushalt in der Schweiz nach Fixkosten übrig, und wie unterscheidet sich das nach Haushaltstyp und Region?</pre>
 <p>So wird sichtbar, welcher Unterschied vom Kontext kommt.</p>
 </section>
@@ -275,19 +280,19 @@
 <h2>Kontext, der vorgegeben ist</h2>
 </section>
 <section class="slide">
-<p class="kicker">Stufe 0</p>
-<h2>Der nackte Prompt</h2>
-<p class="lede">Neue Konversation, keine Dateien, keine Werkzeuge.</p>
-<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Den Auftrag senden und die Antwort speichern.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Welche Zahlen, aus welchem Jahr, mit welchem Beleg?</p></div></div></div>
+<p class="kicker">Element 1</p>
+<h2>System Prompt des Anbieters</h2>
+<p class="lede">Vom Anbieter gesetzt und fest.</p>
+<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>In Claude Code <code>/context</code> eingeben und ablesen, was vor der ersten Nachricht schon im Fenster liegt.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Wie viel Platz belegt der Teil, den niemand selbst geschrieben hat?</p></div></div></div>
 </section>
 <section class="slide">
-<p class="kicker">Stufe 1</p>
+<p class="kicker">Element 2</p>
 <h2>Eine Verfassung für die Redaktion</h2>
 <p class="lede">Person, Publikum und Regeln gelten in jeder Konversation.</p>
 <div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Projekt anlegen, Projektanweisung ausfüllen, Auftrag erneut senden. Das Gegenstück in Claude Code ist <code>CLAUDE.md</code>.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Welche Regel lässt sich am Ergebnis nachprüfen?</p></div></div></div>
 </section>
 <section class="slide">
-<p class="kicker">Stufe 2</p>
+<p class="kicker">Element 3</p>
 <h2>Eigene Dateien, auch zu viele</h2>
 <p class="lede">Das Modell erhält Material, das es nicht kennen kann.</p>
 <div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Notizen und Stilbeispiel ablegen. Gegenprobe: fünf lange Dateien ohne Bezug dazu.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Was gewinnt der Text, was verliert er mit mehr Material?</p></div></div></div>
@@ -301,16 +306,22 @@
 <h2>Kontext, der bereitsteht</h2>
 </section>
 <section class="slide">
-<p class="kicker">Stufe 3</p>
+<p class="kicker">Element 4</p>
+<h2>Memory</h2>
+<p class="lede">Angaben, die aus früheren Konversationen gewachsen sind.</p>
+<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Unter «Settings &gt; Memory» ansehen, was Claude gespeichert hat. In Claude Code zeigt <code>/memory</code> die geladenen Dateien.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Welche Angabe beeinflusst die Antwort, obwohl sie nicht im Auftrag steht?</p></div></div></div>
+</section>
+<section class="slide">
+<p class="kicker">Element 5</p>
 <h2>Gmail und Kalender</h2>
 <p class="lede">Ein Konnektor liest dort, wo die Vorgaben liegen.</p>
 <div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Nur das Label <code>redaktion</code> und den Termin «Redaktionsschluss» lesen lassen. Nichts versenden oder ändern.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Hat Claude nur das gelesen, was verlangt war?</p></div></div></div>
 </section>
 <section class="slide">
-<p class="kicker">Stufe 4</p>
-<h2>Der Researcher</h2>
-<p class="lede">Websuche und Consensus holen fremden Kontext.</p>
-<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Zahlen und Publikationen suchen lassen, Ergebnis als Quellentabelle.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Steht die Zahl wirklich auf der verlinkten Seite?</p></div></div></div>
+<p class="kicker">Element 5</p>
+<h2>Der Lektor als Skill</h2>
+<p class="lede">Ein Ablauf, der erst geladen wird, wenn er gebraucht wird.</p>
+<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Skill <code>lektor</code> anlegen und den Beitrag prüfen lassen.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Welche Fehler wären sonst stehen geblieben?</p></div></div></div>
 </section>
 <section class="slide break">
 <h1>Zweite Pause</h1>
@@ -321,7 +332,19 @@
 <h2>Kontext, der im Gespräch entsteht</h2>
 </section>
 <section class="slide">
-<p class="kicker">Stufe 5</p>
+<p class="kicker">Element 6</p>
+<h2>Der Verlauf wächst</h2>
+<p class="lede">Jede Nachricht und jede Antwort bleibt im Fenster.</p>
+<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>In Claude Code vor und nach mehreren Nachrichten <code>/context</code> aufrufen und die Belegung vergleichen.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Was belegt am Ende mehr Platz: die Regeln oder das Gespräch?</p></div></div></div>
+</section>
+<section class="slide">
+<p class="kicker">Element 7</p>
+<h2>Der Researcher</h2>
+<p class="lede">Websuche und Consensus holen fremden Kontext.</p>
+<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Zahlen und Publikationen suchen lassen, Ergebnis als Quellentabelle.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Steht die Zahl wirklich auf der verlinkten Seite?</p></div></div></div>
+</section>
+<section class="slide">
+<p class="kicker">Element 7</p>
 <h2>Daten direkt vom Bundesamt</h2>
 <p class="lede">APIs und MCP liefern strukturierte Daten mit klarer Herkunft.</p>
 <div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Live-Abfrage beim BFS. Studierende arbeiten mit derselben Tabelle als CSV.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Kombiniert die Antwort Haushaltstyp und Region, obwohl die Daten das nicht hergeben?</p></div></div></div>
@@ -333,16 +356,16 @@
 <p class="meta"><span>Franken pro Monat und Haushalt, Fixkosten: obligatorische Ausgaben sowie Wohnen und Energie. BFS, Haushaltsbudgeterhebung 2022 bis 2024.</span></p>
 </section>
 <section class="slide">
-<p class="kicker">Stufe 6</p>
-<h2>Der Lektor als Skill</h2>
-<p class="lede">Ein Ablauf, der erst geladen wird, wenn er gebraucht wird.</p>
-<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Skill <code>lektor</code> anlegen und den Beitrag prüfen lassen.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Welche Fehler wären sonst stehen geblieben?</p></div></div></div>
-</section>
-<section class="slide">
-<p class="kicker">Stufe 7</p>
+<p class="kicker">Element 7</p>
 <h2>Kontext sichtbar machen</h2>
 <p class="lede">Ein Diagramm mit Apache ECharts als Artifact.</p>
 <div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Zwei Balkendiagramme aus der CSV, mit Quelle und Liste der eingeflossenen Dateien und Regeln.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Zeigt das Bild den Unterschied, den der Text behauptet?</p></div></div></div>
+</section>
+<section class="slide">
+<p class="kicker">Element 8</p>
+<h2>Der nackte Prompt</h2>
+<p class="lede">Neue Konversation, keine Dateien, keine Werkzeuge.</p>
+<div class="grid g2"><div class="card head"><h3>Auftrag</h3><div class="body"><p>Den Auftrag senden und die Antwort speichern.</p></div></div><div class="card head"><h3>Beobachten</h3><div class="body"><p>Welche Zahlen, aus welchem Jahr, mit welchem Beleg?</p></div></div></div>
 </section>
 <section class="slide">
 <p class="kicker">Transfer</p>
@@ -360,11 +383,10 @@
 <div class="logo" role="img" aria-label="HWZ Hochschule für Wirtschaft Zürich"></div>
 </section>
 
-
 </div>
 
 <div class="mark" role="img" aria-label="HWZ"></div>
-<div class="foot">Ein persönlicher Agent in acht Stufen · MCA-AIF26-1 · v0.3.0</div>
+<div class="foot">Ein persönlicher Agent in acht Stufen · MCA-AIF26-1 · v0.4.0</div>
 <div class="hud">
   <button id="prev" aria-label="Vorherige Folie">&#8592;</button>
   <span class="n"><span id="cur">1</span>&thinsp;/&thinsp;<span id="tot">1</span></span>
