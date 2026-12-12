@@ -152,6 +152,7 @@
   .figbox{background:var(--ground);border:1px solid var(--hwz-blue-pale);
           border-radius:var(--r-box);padding:18px;overflow-x:auto}
   .dgm{display:block;width:100%;min-width:640px;height:auto;max-height:64dvh}
+  .dgm-wide{min-width:0;max-height:60dvh}
   .dgm text{font-family:var(--font);font-weight:400}
   .dgm .bx{fill:var(--hwz-blue-pale);stroke:none}
   .dgm .bx2{fill:var(--hwz-blue);stroke:none}
@@ -217,7 +218,7 @@
 <h1>Ein persönlicher Agent in acht Stufen</h1>
 <h2>From Prompt to Context Engineering</h2>
 <hr class="rule">
-<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.4.0</span></div>
+<div class="meta"><span>MCA-AIF26-1</span><span>12.12.2026</span><span>Ralph Hutter</span><span>v0.5.0</span></div>
 </section>
 <section class="slide">
 <p class="kicker">Vorstellung</p>
@@ -228,6 +229,61 @@
 <section class="slide">
 <p class="kicker">Ausgangspunkt</p>
 <p class="big">Der Prompt ist nur die Spitze. Was das Modell liefert, hängt vom ganzen Kontext ab.</p>
+</section>
+<section class="slide fig">
+<p class="kicker">Einführung</p>
+<h2>Fünf Schichten um das Modell</h2>
+<div class="figbox"><svg class="dgm dgm-wide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" fill="#001447" role="img" aria-label="Fünf verschachtelte Schichten um das Modell: 1 Prompt Engineering, 2 Context Engineering, 3 Harness Engineering, 4 Loop Engineering, 5 Graph Engineering.">
+<rect width="1920" height="1080" fill="#fff"/>
+<rect x="20" y="20" width="1880" height="1040" rx="4" fill="#FFFFFF" stroke="#6A7282" stroke-width="1.5"/>
+<circle cx="80" cy="72" r="23" fill="#fff" stroke="#001447" stroke-width="2"/><text x="80" y="80" font-size="24" font-weight="700" text-anchor="middle">5</text>
+<text x="122" y="82" font-size="38" font-weight="700">Graph Engineering</text>
+<text x="509" y="80" font-size="23">Steuerung mehrerer Agenten</text>
+<text x="122" y="122" font-size="23">Zustandsautomaten, paralleles Routing und menschliche Freigabe</text>
+<rect x="122" y="134" width="187" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="215.5" y="159" font-size="19" text-anchor="middle">Graph-Frameworks</text>
+<rect x="325" y="134" width="245" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="447.5" y="159" font-size="19" text-anchor="middle">Multi-Agent-Frameworks</text>
+<rect x="586" y="134" width="235" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="703.5" y="159" font-size="19" text-anchor="middle">Workflow-Bibliotheken</text>
+<rect x="72" y="180" width="1776" height="866" rx="4" fill="#F9F9FB" stroke="#6A7282" stroke-width="1.5"/>
+<circle cx="132" cy="232" r="23" fill="#fff" stroke="#001447" stroke-width="2"/><text x="132" y="240" font-size="24" font-weight="700" text-anchor="middle">4</text>
+<text x="174" y="242" font-size="38" font-weight="700">Loop Engineering</text>
+<text x="540" y="240" font-size="23">Iteration und Autonomie</text>
+<text x="174" y="282" font-size="23">Wiederholungen, Abbruchkriterien, Budgetgrenzen und Übergabe des Zustands</text>
+<rect x="174" y="294" width="187" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="267.5" y="319" font-size="19" text-anchor="middle">Workflow-Engines</text>
+<rect x="377" y="294" width="149" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="451.5" y="319" font-size="19" text-anchor="middle">CI-Pipelines</text>
+<rect x="542" y="294" width="130" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="607.0" y="319" font-size="19" text-anchor="middle">Agent SDKs</text>
+<rect x="688" y="294" width="82" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="729.0" y="319" font-size="19" text-anchor="middle">Evals</text>
+<rect x="124" y="340" width="1672" height="692" rx="4" fill="#FFFFFF" stroke="#6A7282" stroke-width="1.5"/>
+<circle cx="184" cy="392" r="23" fill="#fff" stroke="#001447" stroke-width="2"/><text x="184" y="400" font-size="24" font-weight="700" text-anchor="middle">3</text>
+<text x="226" y="402" font-size="38" font-weight="700">Harness Engineering</text>
+<text x="656" y="400" font-size="23">Ausführung und Leitplanken</text>
+<text x="226" y="442" font-size="23">Tools, Sandboxes, Repo-Regeln (AGENTS.md), Linter und Tests</text>
+<rect x="226" y="454" width="158" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="305.0" y="479" font-size="19" text-anchor="middle">Coding Agents</text>
+<rect x="400" y="454" width="62" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="431.0" y="479" font-size="19" text-anchor="middle">MCP</text>
+<rect x="478" y="454" width="120" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="538.0" y="479" font-size="19" text-anchor="middle">Sandboxes</text>
+<rect x="614" y="454" width="120" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="674.0" y="479" font-size="19" text-anchor="middle">Container</text>
+<rect x="750" y="454" width="82" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="791.0" y="479" font-size="19" text-anchor="middle">Tests</text>
+<rect x="848" y="454" width="101" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="898.5" y="479" font-size="19" text-anchor="middle">Tracing</text>
+<rect x="176" y="500" width="1568" height="518" rx="4" fill="#F9F9FB" stroke="#6A7282" stroke-width="1.5"/>
+<circle cx="236" cy="552" r="23" fill="#fff" stroke="#001447" stroke-width="2"/><text x="236" y="560" font-size="24" font-weight="700" text-anchor="middle">2</text>
+<text x="278" y="562" font-size="38" font-weight="700">Context Engineering</text>
+<text x="708" y="560" font-size="23">Gedächtnis und Grounding</text>
+<text x="278" y="602" font-size="23">Auswählen, abrufen und verdichten, was das Modell sieht</text>
+<rect x="278" y="614" width="197" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="376.5" y="639" font-size="19" text-anchor="middle">Vektordatenbanken</text>
+<rect x="491" y="614" width="168" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="575.0" y="639" font-size="19" text-anchor="middle">Memory-Dienste</text>
+<rect x="675" y="614" width="120" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="735.0" y="639" font-size="19" text-anchor="middle">Retrieval</text>
+<rect x="228" y="660" width="1464" height="344" rx="4" fill="#FFFFFF" stroke="#6A7282" stroke-width="1.5"/>
+<circle cx="288" cy="712" r="23" fill="#fff" stroke="#001447" stroke-width="2"/><text x="288" y="720" font-size="24" font-weight="700" text-anchor="middle">1</text>
+<text x="330" y="722" font-size="38" font-weight="700">Prompt Engineering</text>
+<text x="739" y="720" font-size="23">Anweisungen</text>
+<text x="330" y="762" font-size="23">Rolle, Auftrag, Vorgaben und Ausgabeformat</text>
+<rect x="330" y="774" width="187" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="423.5" y="799" font-size="19" text-anchor="middle">Prompt-Templates</text>
+<rect x="533" y="774" width="206" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="636.0" y="799" font-size="19" text-anchor="middle">Few-Shot-Beispiele</text>
+<rect x="755" y="774" width="206" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="858.0" y="799" font-size="19" text-anchor="middle">Prompt-Optimierung</text>
+<rect x="280" y="820" width="1360" height="170" rx="4" fill="#D3DDF6" stroke="#6A7282" stroke-width="1.5"/>
+<text x="320" y="878" font-size="38" font-weight="700">Modell</text><text x="485" y="876" font-size="23">Kern</text>
+<text x="320" y="918" font-size="23">Reasoning, Planung und Textgenerierung</text>
+<rect x="320" y="934" width="379" height="38" fill="#fff" stroke="#001447" stroke-width="1.3"/><text x="509.5" y="959" font-size="19" text-anchor="middle">Sprachmodelle verschiedener Anbieter</text>
+</svg></div>
 </section>
 <section class="slide fig">
 <p class="kicker">Anatomie</p>
@@ -386,7 +442,7 @@
 </div>
 
 <div class="mark" role="img" aria-label="HWZ"></div>
-<div class="foot">Ein persönlicher Agent in acht Stufen · MCA-AIF26-1 · v0.4.0</div>
+<div class="foot">Ein persönlicher Agent in acht Stufen · MCA-AIF26-1 · v0.5.0</div>
 <div class="hud">
   <button id="prev" aria-label="Vorherige Folie">&#8592;</button>
   <span class="n"><span id="cur">1</span>&thinsp;/&thinsp;<span id="tot">1</span></span>
